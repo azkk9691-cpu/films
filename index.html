@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="TEXT_11">
+        <span>A</span>ZI<span>Z</span>
+    </h1>
+
+
+    <div class="page-frame">
+
+        <header class="header">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Enter your movie name"
+            >
+
+            <select id="category">
+                <option value="All">All</option>
+            </select>
+
+            <select id="sort">
+                <option value="default">Sort</option>
+                <option value="az">A-Z</option>
+                <option value="za">Z-A</option>
+                <option value="rating">IMDb Rating</option>
+                <option value="year">Year</option>
+            </select>
+
+            <button id="searchBtn">Search</button>
+
+        </header>
+
+        <main id="movies"></main>
+
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <img id="modalImg" src="" alt="">
+            <h2 id="modalTitle"></h2>
+            <p><strong>Year:</strong> <span id="modalYear"></span></p>
+            <p><strong>IMDb Rating:</strong> <span id="modalRating"></span></p>
+            <p><strong>Runtime:</strong> <span id="modalRuntime"></span> min</p>
+            <p><strong>Language:</strong> <span id="modalLanguage"></span></p>
+            <p><strong>Categories:</strong> <span id="modalCategories"></span></p>
+            <p><strong>Summary:</strong></p>
+            <p id="modalSummary"></p>
+        </div>
+    </div>
+
+    <script src="movies.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
